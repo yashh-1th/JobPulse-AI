@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+assets/*.png
+
+
+# Large datasets
+data/gsearch_jobs.csv
+data/cleaned_jobs.csv
+
+# Generated files
+data/company_summary.csv
+data/location_summary.csv
+data/remote_summary.csv
+data/skill_pairs.csv
+data/skills_frequency.csv
+data/top_companies.csv
+data/top_locations.csv
+data/top_salary_companies.csv
+
+# Reports
+reports/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
