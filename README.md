@@ -1,28 +1,131 @@
-# JobPulse AI
+# 🚀 JobPulse AI
 
-JobPulse AI is an AI-powered Data Analytics project that analyzes real-world job market data.
+An AI-powered Data Analytics project that analyzes 62,000+ Data Analyst job postings to identify the most in-demand skills, salaries, hiring companies, remote opportunities, and market trends.
 
-## Features
+---
+
+## 📌 Features
 
 - Dataset Overview
-- Exploratory Data Analysis
+- Exploratory Data Analysis (EDA)
 - Skills Analysis
-- Salary Analysis
 - Company Analysis
+- Salary Analysis
 - Market Analysis
 - Resume Parser
 - AI Job Match Score
-- Personalized Skill Suggestions
-- Professional Reports
-- Visualization Charts
+- Skill Gap Suggestions
+- Charts & Visualizations
+- Report Generation
 
-## Tech Stack
+---
+
+## 📂 Project Structure
+
+```
+JobPulse-AI
+│
+├── data/
+├── reports/
+├── dashboard/
+├── src/
+│   ├── ai/
+│   ├── analysis/
+│   ├── utils/
+│   └── visualization/
+│
+├── main.py
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## 🛠 Technologies Used
 
 - Python
 - Pandas
 - NumPy
 - Matplotlib
+- Git
+- GitHub
 
-## Dataset
+---
 
-Data Analyst Job Postings Dataset (Kaggle)
+## 📊 Dataset
+
+Source:
+
+Kaggle – Data Analyst Job Postings
+
+Download the dataset and place it inside:
+
+```
+data/gsearch_jobs.csv
+```
+
+---
+
+## ▶ Installation
+
+Clone Repository
+
+```bash
+git clone https://github.com/yashh-1th/JobPulse-AI.git
+```
+
+Install Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+Run Project
+
+```bash
+python main.py
+```
+
+---
+
+## 📈 Modules
+
+✔ Dataset Overview
+
+✔ Exploratory Data Analysis
+
+✔ Skills Analysis
+
+✔ Company Analysis
+
+✔ Salary Analysis
+
+✔ Market Analysis
+
+✔ Resume Parser
+
+✔ Job Match Score
+
+✔ Charts
+
+✔ Report Generation
+
+---
+
+## 🎯 Future Improvements
+
+- Resume Recommendation Engine
+- AI Career Roadmap
+- Interview Question Generator
+- Resume ATS Score
+- Job Recommendation System
+- Skill Learning Roadmap
+
+---
+
+## 👨‍💻 Author
+
+**Yashwanth Pagidimarri**
+
+GitHub:
+https://github.com/yashh-1th
