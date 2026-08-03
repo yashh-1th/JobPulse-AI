@@ -73,16 +73,10 @@ career_paths = {
     "Reporting Analyst": ["excel", "sql", "powerpoint"]
 }
 print("\nEnter your skills (comma separated)")
-print("\nPaste Resume or Job Description\n")
+user_input = input("Skills : ").lower()
 
-text=input().lower()
-
-user_skills=[]
-
-for skill in top_skills.index:
-    if skill in text:
-        user_skills.append(skill)
 user_skills = [s.strip() for s in user_input.split(",")]
+
 
 matched = []
 missing = []
