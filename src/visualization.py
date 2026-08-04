@@ -1,6 +1,6 @@
 import os
 import matplotlib.pyplot as plt
-from utils.utils import load_data
+from src.utils.utils import load_data
 
 os.makedirs("assets", exist_ok=True)
 
